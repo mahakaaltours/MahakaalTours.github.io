@@ -1,8 +1,17 @@
 {
-    "total_reviews": 939,
+    "total_reviews": 941,
     "rating": 5,
-    "updated_at": "2026-11-30T01:51:12.427Z",
+    "updated_at": "2026-12-02T15:59:08.006Z",
     "reviews": [
+        {
+            "user": {
+                "name": "Shivam Sharma",
+                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjVKPMB8ZRUo4dfPfENXA9Ujjnm_dYuZDbbnCt6M5up-HCZIELs=s64-c-rp-mo-br100"
+            },
+            "rating": 5,
+            "snippet": "owner behaviour is so good book without any problem all is about the owner nature. Best service",
+            "date": "4 days ago"
+        },
         {
             "user": {
                 "name": "Abhishek Shukla",
@@ -11,15 +20,6 @@
             "rating": 5,
             "snippet": "I hired a Scooty from Kathgodam and had a great experience. The owner was extremely supportive, polite and cooperative throughout. The process was smooth and perfect. The best part was the price very visible and budget friendly compare to others. If anyone is planning to explore Nainital or nearby areas, I would definitely recommend taking a Scooty from here. Thank you so much",
             "date": "9 months ago"
-        },
-        {
-            "user": {
-                "name": "Souvik Dutta",
-                "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJL59O95JIl2Ie6aa22BSBk5x3UB4e0ST6cZ57gYKI-Wnc_U-k=s64-c-rp-mo-br100"
-            },
-            "rating": 5,
-            "snippet": "Very good bike rental service. Bhaiya gave me brand new hunter at very reasonable price. Bike conditions are very good. Owners are very good people.",
-            "date": "2 weeks ago"
         },
         {
             "user": {
@@ -59,21 +59,21 @@
         },
         {
             "user": {
-                "name": "Jatin sharma",
-                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjU-yjWze_nMbVKTvE4Z2s7FPnO_K5QQIbjy4jpIGBq4IMDr9ySR=s64-c-rp-mo-br100"
-            },
-            "rating": 5,
-            "snippet": "I rented a classic 350 from kamal bhaiya and the bike was really comfortable and had no braking or other mechanical issues, the clutch was also very smooth, highly recommended 😊",
-            "date": "6 months ago"
-        },
-        {
-            "user": {
                 "name": "Avineesh Parjapati",
                 "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjX9ALBzj4mA6ZwzqBTGTD-5vSkGxWXA-5Sbc6lg56ZJHi5xhRmUPA=s64-c-rp-mo-ba12-br100"
             },
             "rating": 5,
             "snippet": "Recommended Bike rentals\nBest service and trusted bike rental from Kathgodam",
             "date": "a month ago"
+        },
+        {
+            "user": {
+                "name": "Souvik Dutta",
+                "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJL59O95JIl2Ie6aa22BSBk5x3UB4e0ST6cZ57gYKI-Wnc_U-k=s64-c-rp-mo-ba12-br100"
+            },
+            "rating": 5,
+            "snippet": "Very good bike rental service. Bhaiya gave me brand new hunter at very reasonable price. Bike conditions are very good. Owners are very good people.",
+            "date": "2 weeks ago"
         },
         {
             "user": {
