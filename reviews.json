@@ -1,8 +1,17 @@
 {
-    "total_reviews": 965,
+    "total_reviews": 971,
     "rating": 5,
-    "updated_at": "2026-12-11T10:01:18.332Z",
+    "updated_at": "2026-12-13T08:24:54.897Z",
     "reviews": [
+        {
+            "user": {
+                "name": "Nishant Bhandari",
+                "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocIJ8W-CwONafg47f5JcrJ4bLCRsMV02Pq58VhbPxAgmm_3bMA=s64-c-rp-mo-br100"
+            },
+            "rating": 5,
+            "snippet": "We are from Gujarat Great experience nice bike and fully service I will recommend you call the guys come here and take back from brother",
+            "date": "6 days ago"
+        },
         {
             "user": {
                 "name": "Shivam Sharma",
@@ -10,7 +19,7 @@
             },
             "rating": 5,
             "snippet": "owner behaviour is so good book without any problem all is about the owner nature. Best service",
-            "date": "a week ago"
+            "date": "2 weeks ago"
         },
         {
             "user": {
@@ -20,6 +29,24 @@
             "rating": 5,
             "snippet": "I hired a Scooty from Kathgodam and had a great experience. The owner was extremely supportive, polite and cooperative throughout. The process was smooth and perfect. The best part was the price very visible and budget friendly compare to others. If anyone is planning to explore Nainital or nearby areas, I would definitely recommend taking a Scooty from here. Thank you so much",
             "date": "9 months ago"
+        },
+        {
+            "user": {
+                "name": "Parth Choudhary",
+                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjWqr8zfGZdZyKYHjv6GST8fEcHa2HwXEAFnONQItnzHEamIurA=s64-c-rp-mo-br100"
+            },
+            "rating": 5,
+            "snippet": "I rented meteor 350, the bike was well maintained and had no issues during the whole trip.\nThe owner was very reliable, and amiable. Had a really great experience overall.",
+            "date": "2 days ago"
+        },
+        {
+            "user": {
+                "name": "Abhinav Srivastava",
+                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUNOLzsjpHFKdJ69lv8e2kMpIKm0Rq7lsmqY7-ilMn0NZBGNVnnYA=s64-c-rp-mo-br100"
+            },
+            "rating": 5,
+            "snippet": "I had an amazing experience and I just got a new bike just 1 month old...Really Appreciating",
+            "date": "a week ago"
         },
         {
             "user": {
@@ -64,33 +91,6 @@
             },
             "rating": 5,
             "snippet": "Recommended Bike rentals\nBest service and trusted bike rental from Kathgodam",
-            "date": "2 months ago"
-        },
-        {
-            "user": {
-                "name": "Souvik Dutta",
-                "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJL59O95JIl2Ie6aa22BSBk5x3UB4e0ST6cZ57gYKI-Wnc_U-k=s64-c-rp-mo-ba12-br100"
-            },
-            "rating": 5,
-            "snippet": "Very good bike rental service. Bhaiya gave me brand new hunter at very reasonable price. Bike conditions are very good. Owners are very good people.",
-            "date": "3 weeks ago"
-        },
-        {
-            "user": {
-                "name": "Pankaj lalwani",
-                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjV07djnfLWlTvnWbgBU3TiNaYHsninf3ksfkG8I6I1-keeNHh82=s64-c-rp-mo-br100"
-            },
-            "rating": 5,
-            "snippet": "I rented a bike from Mahakal Tours & Bike Rentals, Kathgodam for my trip to Nainital and Kainchi Dham, and the experience was excellent.\n\nThe bike was well-maintained, smooth, and reliable throughout the journey. A special thanks to Deepak Ji for his polite and helpful nature. His behaviour was professional, and he made the entire rental process quick and hassle-free.\n\nIf you're planning to explore Nainital, Kainchi Dham, or nearby places, I highly recommend Mahakal Tours & Bike Rentals for their best service, well-maintained bikes, and outstanding customer support.\n\nThank you, Deepak Ji, for making our trip memorable!",
-            "date": "5 months ago"
-        },
-        {
-            "user": {
-                "name": "alok mishra",
-                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUBa5aWelWiRz81PTVL4mB8ExkJ78nN_B3ueydg7qivd583RgN9=s64-c-rp-mo-br100"
-            },
-            "rating": 5,
-            "snippet": "Everything is good... Deepak pant is very supportive..... I suggest you all guys whenever you plan for coming nainital... Please contact deepak pant for bikes and car ...... Good service and very supportive... Thank you",
             "date": "2 months ago"
         }
     ]
