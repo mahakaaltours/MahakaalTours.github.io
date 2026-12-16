@@ -1,7 +1,7 @@
 {
-    "total_reviews": 977,
+    "total_reviews": 978,
     "rating": 5,
-    "updated_at": "2026-12-14T08:55:39.300Z",
+    "updated_at": "2026-12-16T09:09:05.878Z",
     "reviews": [
         {
             "user": {
@@ -37,7 +37,7 @@
             },
             "rating": 5,
             "snippet": "I rented meteor 350, the bike was well maintained and had no issues during the whole trip.\nThe owner was very reliable, and amiable. Had a really great experience overall.",
-            "date": "3 days ago"
+            "date": "5 days ago"
         },
         {
             "user": {
