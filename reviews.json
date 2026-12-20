@@ -1,8 +1,17 @@
 {
-    "total_reviews": 985,
+    "total_reviews": 986,
     "rating": 5,
-    "updated_at": "2026-12-19T22:51:32.583Z",
+    "updated_at": "2026-12-20T23:11:43.744Z",
     "reviews": [
+        {
+            "user": {
+                "name": "Aniruddh bhawariya",
+                "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocI5fFdSRiWCjjsXzASaxhMRIzSfcPHPw6AfFxL1AG-7UAbF6A=s64-c-rp-mo-br100"
+            },
+            "rating": 5,
+            "snippet": "I rented a bike from Mahakal Tours & Bike Rentals, Kathgodam for my trip to Munsiyari and Kainchi Dham, and the experience was good.\n\nThe bike was well-maintained, smooth, and reliable throughout the journey. A special thanks to Deepak Ji for his polite and helpful nature. His behaviour was professional, and he made the entire rental process quick and hassle-free.\n\nThank you, Deepak Ji, for making our trip memorable!",
+            "date": "a week ago"
+        },
         {
             "user": {
                 "name": "Nishant Bhandari",
@@ -10,16 +19,7 @@
             },
             "rating": 5,
             "snippet": "We are from Gujarat Great experience nice bike and fully service I will recommend you call the guys come here and take back from brother",
-            "date": "a week ago"
-        },
-        {
-            "user": {
-                "name": "Shivam Sharma",
-                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjVKPMB8ZRUo4dfPfENXA9Ujjnm_dYuZDbbnCt6M5up-HCZIELs=s64-c-rp-mo-br100"
-            },
-            "rating": 5,
-            "snippet": "owner behaviour is so good book without any problem all is about the owner nature. Best service",
-            "date": "3 weeks ago"
+            "date": "2 weeks ago"
         },
         {
             "user": {
@@ -46,7 +46,16 @@
             },
             "rating": 5,
             "snippet": "I had an amazing experience and I just got a new bike just 1 month old...Really Appreciating",
-            "date": "2 weeks ago"
+            "date": "3 weeks ago"
+        },
+        {
+            "user": {
+                "name": "Shivam Sharma",
+                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjVKPMB8ZRUo4dfPfENXA9Ujjnm_dYuZDbbnCt6M5up-HCZIELs=s64-c-rp-mo-br100"
+            },
+            "rating": 5,
+            "snippet": "owner behaviour is so good book without any problem all is about the owner nature. Best service",
+            "date": "3 weeks ago"
         },
         {
             "user": {
@@ -68,15 +77,6 @@
         },
         {
             "user": {
-                "name": "Ashok Mal",
-                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjX2b8II7M-WKRQtGc1lKaVu2XS-N_nY8gsVGmYpFcLVAR3ODzgu=s64-c-rp-mo-ba12-br100"
-            },
-            "rating": 5,
-            "snippet": "⭐Excellent Two-Wheeler Rental Service!⭐️\n\nHad a great experience with Mahakaal Tour and Travels, Kathgodam. Deepak ji is very cooperative and helpful, prices are reasonable, and the two-wheelers are well-maintained. A genuine and reliable option for authentic self-ride two-wheeler rentals in Kathgodam.",
-            "date": "a month ago"
-        },
-        {
-            "user": {
                 "name": "prachi sharma",
                 "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjWvRf8dSai6cY96C8g9BWpDdnGMWEMSaqZLNGWu6mMy8tXzPiM=s64-c-rp-mo-br100"
             },
@@ -86,12 +86,12 @@
         },
         {
             "user": {
-                "name": "Avineesh Parjapati",
-                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjX9ALBzj4mA6ZwzqBTGTD-5vSkGxWXA-5Sbc6lg56ZJHi5xhRmUPA=s64-c-rp-mo-ba12-br100"
+                "name": "Hina Agrawal",
+                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjVw9Bp5-1l73zWS2Er_BFegZO03HgAemJtQG0FdGeQWQTTsj-Y=s64-c-rp-mo-br100"
             },
-            "rating": 5,
-            "snippet": "Recommended Bike rentals\nBest service and trusted bike rental from Kathgodam",
-            "date": "2 months ago"
+            "rating": 4,
+            "snippet": "The experience of having bike was good and in future we will love to have it again.",
+            "date": "a week ago"
         }
     ]
 }
