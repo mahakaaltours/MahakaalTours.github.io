@@ -1,7 +1,7 @@
 {
-    "total_reviews": 986,
+    "total_reviews": 995,
     "rating": 5,
-    "updated_at": "2026-12-20T23:11:43.744Z",
+    "updated_at": "2026-12-23T00:13:54.857Z",
     "reviews": [
         {
             "user": {
@@ -68,30 +68,30 @@
         },
         {
             "user": {
-                "name": "Ꮢᴏʜꫝɴ Ƥatel",
-                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXi8wbBWlLwq_hfC_QBN6eBJP6vgKQcgsKaxhNUFbRvF2cp-mjl4w=s64-c-rp-mo-br100"
-            },
-            "rating": 5,
-            "snippet": "The experience was amazing! 🏍️ One of the best bike rental services in Kathgodam. Deepak Bhai is a very supportive and helpful person. Highly recommended if you’re travelling to Nainital and Kainchi Dham. 🙌✨",
-            "date": "a month ago"
-        },
-        {
-            "user": {
-                "name": "prachi sharma",
-                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjWvRf8dSai6cY96C8g9BWpDdnGMWEMSaqZLNGWu6mMy8tXzPiM=s64-c-rp-mo-br100"
-            },
-            "rating": 5,
-            "snippet": "Kamal bhaiya was very helpful and we had a very good tour, all thanks to the condition of the bike. We took bullet classic 350 and it was so comfortable that we took it till ranikhet and above yet as a pillion i had no issues.\nPlease rent your bikes/scooty from here, they offer very good condition bikes ☺️",
-            "date": "7 months ago"
-        },
-        {
-            "user": {
                 "name": "Hina Agrawal",
                 "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjVw9Bp5-1l73zWS2Er_BFegZO03HgAemJtQG0FdGeQWQTTsj-Y=s64-c-rp-mo-br100"
             },
             "rating": 4,
             "snippet": "The experience of having bike was good and in future we will love to have it again.",
-            "date": "a week ago"
+            "date": "2 weeks ago"
+        },
+        {
+            "user": {
+                "name": "Avineesh Parjapati",
+                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjX9ALBzj4mA6ZwzqBTGTD-5vSkGxWXA-5Sbc6lg56ZJHi5xhRmUPA=s64-c-rp-mo-ba12-br100"
+            },
+            "rating": 5,
+            "snippet": "Recommended Bike rentals\nBest service and trusted bike rental from Kathgodam",
+            "date": "2 months ago"
+        },
+        {
+            "user": {
+                "name": "Souvik Dutta",
+                "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJL59O95JIl2Ie6aa22BSBk5x3UB4e0ST6cZ57gYKI-Wnc_U-k=s64-c-rp-mo-ba12-br100"
+            },
+            "rating": 5,
+            "snippet": "Very good bike rental service. Bhaiya gave me brand new hunter at very reasonable price. Bike conditions are very good. Owners are very good people.",
+            "date": "a month ago"
         }
     ]
 }
