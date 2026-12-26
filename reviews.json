@@ -1,7 +1,7 @@
 {
-    "total_reviews": 1001,
+    "total_reviews": 1002,
     "rating": 5,
-    "updated_at": "2026-12-24T23:58:52.366Z",
+    "updated_at": "2026-12-26T23:27:47.778Z",
     "reviews": [
         {
             "user": {
@@ -41,21 +41,12 @@
         },
         {
             "user": {
-                "name": "Abhinav Srivastava",
-                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUNOLzsjpHFKdJ69lv8e2kMpIKm0Rq7lsmqY7-ilMn0NZBGNVnnYA=s64-c-rp-mo-br100"
-            },
-            "rating": 5,
-            "snippet": "I had an amazing experience and I just got a new bike just 1 month old...Really Appreciating",
-            "date": "3 weeks ago"
-        },
-        {
-            "user": {
                 "name": "Shivam Sharma",
                 "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjVKPMB8ZRUo4dfPfENXA9Ujjnm_dYuZDbbnCt6M5up-HCZIELs=s64-c-rp-mo-br100"
             },
             "rating": 5,
             "snippet": "owner behaviour is so good book without any problem all is about the owner nature. Best service",
-            "date": "3 weeks ago"
+            "date": "4 weeks ago"
         },
         {
             "user": {
@@ -65,6 +56,15 @@
             "rating": 5,
             "snippet": "I rented a bike here and had an amazing experience. The vehicle was clean, well-serviced, and ready on time. Staff was very cooperative and guided me well. Highly satisfied!",
             "date": "a year ago"
+        },
+        {
+            "user": {
+                "name": "Abhinav Srivastava",
+                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUNOLzsjpHFKdJ69lv8e2kMpIKm0Rq7lsmqY7-ilMn0NZBGNVnnYA=s64-c-rp-mo-br100"
+            },
+            "rating": 5,
+            "snippet": "I had an amazing experience and I just got a new bike just 1 month old...Really Appreciating",
+            "date": "3 weeks ago"
         },
         {
             "user": {
