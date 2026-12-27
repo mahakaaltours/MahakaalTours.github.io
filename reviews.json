@@ -1,7 +1,7 @@
 {
     "total_reviews": 1002,
     "rating": 5,
-    "updated_at": "2026-12-26T23:27:47.778Z",
+    "updated_at": "2026-12-27T23:34:17.098Z",
     "reviews": [
         {
             "user": {
@@ -19,7 +19,7 @@
             },
             "rating": 5,
             "snippet": "We are from Gujarat Great experience nice bike and fully service I will recommend you call the guys come here and take back from brother",
-            "date": "2 weeks ago"
+            "date": "3 weeks ago"
         },
         {
             "user": {
@@ -29,15 +29,6 @@
             "rating": 5,
             "snippet": "I hired a Scooty from Kathgodam and had a great experience. The owner was extremely supportive, polite and cooperative throughout. The process was smooth and perfect. The best part was the price very visible and budget friendly compare to others. If anyone is planning to explore Nainital or nearby areas, I would definitely recommend taking a Scooty from here. Thank you so much",
             "date": "10 months ago"
-        },
-        {
-            "user": {
-                "name": "Parth Choudhary",
-                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjWqr8zfGZdZyKYHjv6GST8fEcHa2HwXEAFnONQItnzHEamIurA=s64-c-rp-mo-br100"
-            },
-            "rating": 5,
-            "snippet": "I rented meteor 350, the bike was well maintained and had no issues during the whole trip.\nThe owner was very reliable, and amiable. Had a really great experience overall.",
-            "date": "2 weeks ago"
         },
         {
             "user": {
@@ -64,7 +55,7 @@
             },
             "rating": 5,
             "snippet": "I had an amazing experience and I just got a new bike just 1 month old...Really Appreciating",
-            "date": "3 weeks ago"
+            "date": "4 weeks ago"
         },
         {
             "user": {
@@ -83,6 +74,15 @@
             "rating": 5,
             "snippet": "Recommended Bike rentals\nBest service and trusted bike rental from Kathgodam",
             "date": "2 months ago"
+        },
+        {
+            "user": {
+                "name": "Parth Choudhary",
+                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjWqr8zfGZdZyKYHjv6GST8fEcHa2HwXEAFnONQItnzHEamIurA=s64-c-rp-mo-br100"
+            },
+            "rating": 5,
+            "snippet": "I rented meteor 350, the bike was well maintained and had no issues during the whole trip.\nThe owner was very reliable, and amiable. Had a really great experience overall.",
+            "date": "2 weeks ago"
         },
         {
             "user": {
