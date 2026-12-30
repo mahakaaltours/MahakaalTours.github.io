@@ -1,7 +1,7 @@
 {
-    "total_reviews": 1002,
+    "total_reviews": 1007,
     "rating": 5,
-    "updated_at": "2026-12-27T23:34:17.098Z",
+    "updated_at": "2026-12-30T01:14:35.797Z",
     "reviews": [
         {
             "user": {
@@ -37,7 +37,7 @@
             },
             "rating": 5,
             "snippet": "owner behaviour is so good book without any problem all is about the owner nature. Best service",
-            "date": "4 weeks ago"
+            "date": "a month ago"
         },
         {
             "user": {
@@ -55,7 +55,7 @@
             },
             "rating": 5,
             "snippet": "I had an amazing experience and I just got a new bike just 1 month old...Really Appreciating",
-            "date": "4 weeks ago"
+            "date": "a month ago"
         },
         {
             "user": {
@@ -64,7 +64,7 @@
             },
             "rating": 4,
             "snippet": "The experience of having bike was good and in future we will love to have it again.",
-            "date": "2 weeks ago"
+            "date": "3 weeks ago"
         },
         {
             "user": {
